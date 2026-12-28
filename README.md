@@ -9,11 +9,11 @@
 
 ## Things I've built
 
-Frontend and backend on every one. Click a card to open it, or read the [case studies](https://ankukumardev.vercel.app/#work).
+Click a card to open the live site or code, or read the [case studies](https://ankukumardev.vercel.app/#work).
 
 <p align="center">
-  <a href="https://campus24x7.in/"><img alt="Campus 24x7: ERP platform for schools and colleges. Next.js, Node.js, MySQL" src="./assets/campus.svg" width="410"></a>
-  <a href="https://ankukumardev.vercel.app/projects/solution-world-24x7"><img alt="Solution World 24x7: clients, projects and invoices in one place" src="./assets/solution-world.svg" width="410"></a>
+  <a href="https://github.com/ankukumar1/PCOS-frontend"><img alt="PCOS Health: cycle, symptom and medication tracking. React Native, NestJS, MySQL" src="./assets/pcos-health.svg" width="410"></a>
+  <a href="https://github.com/ankukumar1/Apartment-Tenant"><img alt="Apartment Tenant Manager: properties, tenants, billing and repairs. Next.js, TypeScript, Tailwind CSS" src="./assets/apartment-tenant.svg" width="410"></a>
   <a href="https://1post-now-frontend.vercel.app/"><img alt="1PostNow: one post, published to every platform. React, Vite, Socket.IO" src="./assets/1postnow.svg" width="410"></a>
   <a href="https://appointment.vaidban.com/"><img alt="ClikCheck: consultation booking and clinic queues. React, Node.js, MySQL" src="./assets/clikcheck.svg" width="410"></a>
   <a href="https://yourtutors.vercel.app/"><img alt="TuitionApp: connects students and parents with tutors. Next.js" src="./assets/tuitionapp.svg" width="410"></a>
@@ -39,16 +39,18 @@ Frontend and backend on every one. Click a card to open it, or read the [case st
 <p align="center">
   <img alt="GitHub contributions over the last month" width="850" src="https://github-readme-activity-graph.vercel.app/graph?username=ankukumar1&hide_border=true&area=true&radius=16&bg_color=2a2359&color=fff4e0&title_color=ffc93c&line=ff7a5c&point=ffc93c&area_color=ff7a5c&custom_title=Contributions%20in%20the%20last%20month">
 </p>
+<p align="center">
+  <img alt="Calendar of GitHub contributions over the last year" src="./assets/contributions.svg" width="850">
+</p>
 
 <details>
 <summary><b>More code to explore</b></summary>
 <br>
 
 - [Employee Management System](https://github.com/ankukumar1/Employee-Management-System1): employee records, authentication and role management
-- [Apartment Tenant Manager](https://github.com/ankukumar1/Apartment-Tenant): tenant records, leases and payment tracking
 - [LuminaBlog](https://github.com/ankukumar1/LuminaBlog---Professional-Full-Stack-Blog-Platform): blog platform with a rich editor, categories and comments
 - [CoachPro](https://github.com/ankukumar1/CoachPro-Coaching-Institute-Management-Platform-Landing-page): landing site for a coaching institute platform
-- PCOS Health Management System: [frontend](https://github.com/ankukumar1/PCOS-frontend) and [backend](https://github.com/ankukumar1/PCOS-backend)
+- [PCOS Health backend](https://github.com/ankukumar1/PCOS-backend): the NestJS and MySQL API behind the PCOS Health app
 
 </details>
 
