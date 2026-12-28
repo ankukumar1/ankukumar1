@@ -2,10 +2,9 @@ name: Update contribution calendar
 
 on:
   schedule:
-    - cron: "17 * * * *" # every hour
+    - cron: "7,22,37,52 * * * *" # every 15 minutes, picks up work in all repos
   push:
     branches: [main]
-    paths: [scripts/contributions.py, .github/workflows/contributions.yml]
   workflow_dispatch:
 
 concurrency: contribution-calendar
@@ -18,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Give GitHub a minute to count the new push
+        if: github.event_name == 'push'
+        run: sleep 60
       - uses: actions/checkout@v4
       - run: python3 scripts/contributions.py
       - name: Commit the new image if it changed
@@ -26,4 +28,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update contribution calendar" -- assets/contributions.svg
+          git pull --rebase
           git push
