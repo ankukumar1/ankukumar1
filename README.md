@@ -40,7 +40,7 @@ Click a card to open the live site or code, or read the [case studies](https://a
   <img alt="GitHub contributions over the last month" width="850" src="https://github-readme-activity-graph.vercel.app/graph?username=ankukumar1&hide_border=true&area=true&radius=16&bg_color=2a2359&color=fff4e0&title_color=ffc93c&line=ff7a5c&point=ffc93c&area_color=ff7a5c&custom_title=Contributions%20in%20the%20last%20month">
 </p>
 <p align="center">
-  <img alt="Calendar of GitHub contributions over the last year" src="./assets/contributions.svg" width="850">
+  <a href="https://raw.githubusercontent.com/ankukumar1/ankukumar1/main/assets/contributions.svg"><img alt="Calendar of GitHub contributions over the last year" title="Click, then hover any day to see its contributions" src="./assets/contributions.svg" width="850"></a>
 </p>
 
 <details>
