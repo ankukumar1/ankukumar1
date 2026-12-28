@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="190" viewBox="0 0 410 190" role="img" aria-labelledby="t"><title id="t">TuitionApp</title>
+<defs><clipPath id="r"><rect x="1" y="1" width="408" height="188" rx="12"/></clipPath></defs>
+<g clip-path="url(#r)"><rect width="410" height="190" fill="#0d1117"/><rect width="6" height="190" fill="#bf8700"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><text x="24" y="34" font-size="13" fill="#9198a1">Marketplace</text><text x="386" y="34" text-anchor="end" font-size="13" font-weight="600" fill="#4493f8">Live site ↗</text>
+<text x="24" y="68" font-size="24" font-weight="700" fill="#e6edf3">TuitionApp</text>
+<text x="24" y="98" font-size="16" fill="#9198a1">Connects students and</text><text x="24" y="120" font-size="16" fill="#9198a1">parents with tutors</text><rect x="24" y="142" width="79" height="26" rx="13" fill="#161b22" stroke="#30363d"/><text x="63.7" y="159.5" text-anchor="middle" font-size="13" fill="#e6edf3">Next.js</text></g>
+<rect x="1" y="1" width="408" height="188" rx="12" fill="none" stroke="#30363d"/></svg>
